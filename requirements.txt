@@ -1,0 +1,4 @@
+pyTelegramBotAPI  # For import telebot and from telebot import types
+Flask             # For from flask import Flask (used for the Flask Keep Alive)
+requests          # For import requests (used for polling exceptions)
+psutil            # For import psutil
